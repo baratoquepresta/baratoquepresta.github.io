@@ -1,5 +1,53 @@
 [
  {
+  "num": 5,
+  "nome": "Mascara De Cilios Melu Ruby Rose Rimel",
+  "preco": 11.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m36oq3afyevv79",
+  "link": "https://s.shopee.com.br/3g5tXiJvv9",
+  "termo": "máscara de cílios",
+  "nota": "4.9",
+  "vendas": 8886,
+  "beneficio": "Cílios lá em cima em uma passada só.",
+  "data": "2026-12-09T23:45:19.355453+00:00"
+ },
+ {
+  "num": 4,
+  "nome": "Mascara Hidratação Ouro Marroquino",
+  "preco": 39.97,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-8258e-mu2pnkkmwufa02",
+  "link": "https://s.shopee.com.br/BW1hvdqAU",
+  "termo": "máscara capilar",
+  "nota": "4.9",
+  "vendas": 13713,
+  "beneficio": "Hidratação de salão em casa.",
+  "data": "2026-12-09T23:45:19.355447+00:00"
+ },
+ {
+  "num": 3,
+  "nome": "Creme Gel Regenerador Facial Gota",
+  "preco": 41.49,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
+  "link": "https://s.shopee.com.br/qliV9WQBh",
+  "termo": "hidratante facial",
+  "nota": "4.9",
+  "vendas": 13826,
+  "beneficio": "Pele macia o dia inteiro, sem sensação grudenta.",
+  "data": "2026-12-09T23:45:19.355439+00:00"
+ },
+ {
+  "num": 2,
+  "nome": "Body Splash My Sweet Delight Barbour s",
+  "preco": 44.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lr-mq228ungk5c142",
+  "link": "https://s.shopee.com.br/7VIcRP2dqq",
+  "termo": "body splash",
+  "nota": "4.8",
+  "vendas": 13624,
+  "beneficio": "Cheirinho gostoso que dura.",
+  "data": "2026-12-09T23:45:19.355398+00:00"
+ },
+ {
   "num": 1,
   "nome": "Hidrabene Clareador Skincare Clareador",
   "preco": 71.16,
