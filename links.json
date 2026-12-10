@@ -1,5 +1,41 @@
 [
  {
+  "num": 8,
+  "nome": "Oil Tint BT Coca-Cola - Bruna Tavares",
+  "preco": 34.99,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-8260p-mlw8fmxkwkjpc6",
+  "link": "https://s.shopee.com.br/8VB9zCz6Yi",
+  "termo": "lip tint",
+  "nota": "5",
+  "vendas": 733,
+  "beneficio": "Boca com cor de saúde o dia inteiro.",
+  "data": "2026-12-10T15:17:37.144327+00:00"
+ },
+ {
+  "num": 7,
+  "nome": "Creme Para Pentear Definição Natural",
+  "preco": 37.55,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lt-mpwvif6l0pvl1d",
+  "link": "https://s.shopee.com.br/9pgYFiwKPV",
+  "termo": "creme de pentear",
+  "nota": "4.9",
+  "vendas": 10936,
+  "beneficio": "Cachos definidos e sem frizz.",
+  "data": "2026-12-10T15:17:37.144322+00:00"
+ },
+ {
+  "num": 6,
+  "nome": "NIVEA Loção Hidratante Milk Pele Seca",
+  "preco": 48.98,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfmtgifiz28707",
+  "link": "https://s.shopee.com.br/30qE7ADbzl",
+  "termo": "hidratante corporal",
+  "nota": "5",
+  "vendas": 21845,
+  "beneficio": "Pele macia e cheirosa o dia inteiro.",
+  "data": "2026-12-10T15:17:37.144302+00:00"
+ },
+ {
   "num": 5,
   "nome": "Mascara De Cilios Melu Ruby Rose Rimel",
   "preco": 11.99,
