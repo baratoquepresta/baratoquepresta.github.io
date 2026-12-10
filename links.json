@@ -1,5 +1,41 @@
 [
  {
+  "num": 11,
+  "nome": "Caneta Francesinha de Salão",
+  "preco": 9.88,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820m5-mtvxq52odszl71",
+  "link": "https://s.shopee.com.br/6AnGRynP7R",
+  "termo": "delineador",
+  "nota": "4.8",
+  "vendas": 4349,
+  "beneficio": "Traço fininho e preciso.",
+  "data": "2026-12-10T23:47:41.238685+00:00"
+ },
+ {
+  "num": 10,
+  "nome": "Body splash feminino arabe ayra 100ml",
+  "preco": 25.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
+  "link": "https://s.shopee.com.br/3g5vTNs2Xo",
+  "termo": "body splash",
+  "nota": "4.8",
+  "vendas": 12188,
+  "beneficio": "Cheirinho gostoso que dura.",
+  "data": "2026-12-10T23:47:41.238679+00:00"
+ },
+ {
+  "num": 9,
+  "nome": "2 Óleos Extraordinário Elseve 100ml",
+  "preco": 69.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820ly-mw64h30g6cchb9",
+  "link": "https://s.shopee.com.br/AUwFbwJdhI",
+  "termo": "óleo capilar",
+  "nota": "5",
+  "vendas": 47438,
+  "beneficio": "Brilho no cabelo com poucas gotas.",
+  "data": "2026-12-10T23:47:41.238659+00:00"
+ },
+ {
   "num": 8,
   "nome": "Oil Tint BT Coca-Cola - Bruna Tavares",
   "preco": 34.99,
