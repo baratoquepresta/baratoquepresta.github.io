@@ -1,5 +1,17 @@
 [
  {
+  "num": 20,
+  "nome": "Removedor de Cola em Creme",
+  "preco": 14.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820me-ms592cjybif9c2",
+  "link": "https://s.shopee.com.br/3g5x4G25wn",
+  "termo": "removedor de maquiagem",
+  "nota": "4.9",
+  "vendas": 3825,
+  "beneficio": "Remove até a make à prova d'água.",
+  "data": "2026-12-11T23:46:29.594736+00:00"
+ },
+ {
   "num": 19,
   "nome": "100 Esponjas + Aplicador metálico",
   "preco": 11.4,
