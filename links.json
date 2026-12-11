@@ -1,5 +1,41 @@
 [
  {
+  "num": 19,
+  "nome": "100 Esponjas + Aplicador metálico",
+  "preco": 11.4,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhdq12qdslf4d",
+  "link": "https://s.shopee.com.br/9V3jRypi3Z",
+  "termo": "manicure",
+  "nota": "5",
+  "vendas": 10301,
+  "beneficio": "Economia de salão todo mês.",
+  "data": "2026-12-11T15:17:22.081615+00:00"
+ },
+ {
+  "num": 18,
+  "nome": "Mousse Demaquilante Facial Sabonete",
+  "preco": 14.5,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lq4q537vkilbf8",
+  "link": "https://s.shopee.com.br/6L6hg9xIQs",
+  "termo": "sabonete facial",
+  "nota": "4.9",
+  "vendas": 2580,
+  "beneficio": "Limpa sem ressecar.",
+  "data": "2026-12-11T15:17:22.081609+00:00"
+ },
+ {
+  "num": 17,
+  "nome": "5 a 15 Buchas de Banho Corporal",
+  "preco": 18.81,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lg-mt4apyvswiyu80",
+  "link": "https://s.shopee.com.br/AKcqRVZL1K",
+  "termo": "esfoliante corporal",
+  "nota": "5",
+  "vendas": 3651,
+  "beneficio": "Tira as células mortas sem agredir.",
+  "data": "2026-12-11T15:17:22.081589+00:00"
+ },
+ {
   "num": 16,
   "nome": "Esmalte Metalizado Efeito Gel Seca Sem",
   "preco": 14.9,
