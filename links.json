@@ -1,5 +1,41 @@
 [
  {
+  "num": 28,
+  "nome": "BB CreamBase/Corretivo com Esponja",
+  "preco": 27.59,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1jvmgodmffube",
+  "link": "https://s.shopee.com.br/4qHvUJ7RTg",
+  "termo": "corretivo",
+  "nota": "4.9",
+  "vendas": 28661,
+  "beneficio": "Some com a olheira em segundos.",
+  "data": "2026-12-12T15:18:10.742153+00:00"
+ },
+ {
+  "num": 27,
+  "nome": "Óleo Finalizador Extraordinário, Anti",
+  "preco": 29.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+  "link": "https://s.shopee.com.br/4qHvUJ3BBa",
+  "termo": "óleo capilar",
+  "nota": "4.9",
+  "vendas": 31281,
+  "beneficio": "Pontas macias e sem frizz.",
+  "data": "2026-12-12T15:18:10.742147+00:00"
+ },
+ {
+  "num": 26,
+  "nome": "NIVEA Creme Hidratante Lata 145g",
+  "preco": 39.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-meeb6o4j241s19",
+  "link": "https://s.shopee.com.br/2Vu0i13C86",
+  "termo": "hidratante facial",
+  "nota": "5",
+  "vendas": 10240,
+  "beneficio": "Básico que não pode faltar na rotina.",
+  "data": "2026-12-12T15:18:10.742127+00:00"
+ },
+ {
   "num": 25,
   "nome": "Touca De Cetim Com Faixa Anti Frizz",
   "preco": 7.49,
