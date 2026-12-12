@@ -1,5 +1,65 @@
 [
  {
+  "num": 25,
+  "nome": "Touca De Cetim Com Faixa Anti Frizz",
+  "preco": 7.49,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820m5-mp045gic3rwl8f",
+  "link": "https://s.shopee.com.br/AKcrq3RwvH",
+  "termo": "faixa skincare",
+  "nota": "4.8",
+  "vendas": 1204,
+  "beneficio": "Segura o cabelo na hora do skincare.",
+  "data": "2026-12-12T12:17:09.789536+00:00"
+ },
+ {
+  "num": 24,
+  "nome": "Escova Raquete Curvada + Magica",
+  "preco": 12.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lv-mqxjra1gjkskae",
+  "link": "https://s.shopee.com.br/70MPrvaEso",
+  "termo": "touca de cetim",
+  "nota": "4.9",
+  "vendas": 5707,
+  "beneficio": "Acorda com menos frizz.",
+  "data": "2026-12-12T12:17:09.789531+00:00"
+ },
+ {
+  "num": 23,
+  "nome": "Lixador de Pé Elétrico - Esfoliador",
+  "preco": 15.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lr68nerol2joe0",
+  "link": "https://s.shopee.com.br/7VIgSqTw3D",
+  "termo": "manicure",
+  "nota": "4.8",
+  "vendas": 11756,
+  "beneficio": "Tudo pra fazer a unha em casa.",
+  "data": "2026-12-12T12:17:09.789527+00:00"
+ },
+ {
+  "num": 22,
+  "nome": "Máscara de Cílios de Boneca Efeito",
+  "preco": 23.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820ld-ml7z0nsihb0n3c",
+  "link": "https://s.shopee.com.br/80Ex3lJImj",
+  "termo": "máscara de cílios",
+  "nota": "4.9",
+  "vendas": 2992,
+  "beneficio": "Cílios lá em cima em uma passada só.",
+  "data": "2026-12-12T12:17:09.789520+00:00"
+ },
+ {
+  "num": 21,
+  "nome": "Body splash masculino vibration 200ml",
+  "preco": 36.46,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820ld-mukmdt0ea1hec7",
+  "link": "https://s.shopee.com.br/40ioIPU84g",
+  "termo": "body splash",
+  "nota": "4.8",
+  "vendas": 5494,
+  "beneficio": "Perfume leve pro dia a dia.",
+  "data": "2026-12-12T12:17:09.789498+00:00"
+ },
+ {
   "num": 20,
   "nome": "Removedor de Cola em Creme",
   "preco": 14.99,
