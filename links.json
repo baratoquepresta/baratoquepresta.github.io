@@ -1,5 +1,53 @@
 [
  {
+  "num": 40,
+  "nome": "NIVEA Água Micelar Facial MicellAir",
+  "preco": 28.82,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lx-mvlxallg56gwb7",
+  "link": "https://s.shopee.com.br/30qItojibM",
+  "termo": "água micelar",
+  "nota": "5",
+  "vendas": 1287,
+  "beneficio": "Limpeza suave pra pele sensível.",
+  "data": "2026-12-13T15:19:03.598468+00:00"
+ },
+ {
+  "num": 39,
+  "nome": "Alicate de Cutícula Mundial 522C",
+  "preco": 32.9,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-7rbk0-lktyq6753ip22a",
+  "link": "https://s.shopee.com.br/4qHx5BULvt",
+  "termo": "manicure",
+  "nota": "4.9",
+  "vendas": 7693,
+  "beneficio": "Economia de salão todo mês.",
+  "data": "2026-12-13T15:19:03.598464+00:00"
+ },
+ {
+  "num": 38,
+  "nome": "Body Splash Rich Barbour s Beauty",
+  "preco": 54.53,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lo-mpuy63ra58g3e1",
+  "link": "https://s.shopee.com.br/30qItoWrbi",
+  "termo": "body splash",
+  "nota": "4.9",
+  "vendas": 2736,
+  "beneficio": "Cheirinho gostoso que dura.",
+  "data": "2026-12-13T15:19:03.598458+00:00"
+ },
+ {
+  "num": 37,
+  "nome": "finição Natural com Creme para Pentear",
+  "preco": 58.8,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzowtppn4lf74",
+  "link": "https://s.shopee.com.br/5fr44iIRtQ",
+  "termo": "creme de pentear",
+  "nota": "4.9",
+  "vendas": 5221,
+  "beneficio": "Cabelo alinhado o dia todo.",
+  "data": "2026-12-13T15:19:03.598438+00:00"
+ },
+ {
   "num": 36,
   "nome": "JBSARA Revive Spicule Shot 102 Ampoule",
   "preco": 3.49,
