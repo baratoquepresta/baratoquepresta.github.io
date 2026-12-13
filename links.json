@@ -1,5 +1,65 @@
 [
  {
+  "num": 36,
+  "nome": "JBSARA Revive Spicule Shot 102 Ampoule",
+  "preco": 3.49,
+  "img": "https://cf.shopee.com.br/file/sg-11134207-8258w-mrv26l1j53igaa",
+  "link": "https://s.shopee.com.br/2qWsVFJJna",
+  "termo": "skin care",
+  "nota": "5",
+  "vendas": 34177,
+  "beneficio": "Rotina de cuidado sem gastar muito.",
+  "data": "2026-12-13T12:18:34.473674+00:00"
+ },
+ {
+  "num": 35,
+  "nome": "Esmalte Magnético Olho de Gato Eye Cat",
+  "preco": 19.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820le-mn4ebxut11q92a",
+  "link": "https://s.shopee.com.br/7VIi3owoFO",
+  "termo": "esmalte",
+  "nota": "5",
+  "vendas": 4561,
+  "beneficio": "Cor bonita e boa duração.",
+  "data": "2026-12-13T12:18:34.473670+00:00"
+ },
+ {
+  "num": 34,
+  "nome": "Paleta Ruby Rose Honor Glass Glam",
+  "preco": 20.69,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-82595-mqhs8edl28e9f1",
+  "link": "https://s.shopee.com.br/8AYOr2lTLJ",
+  "termo": "paleta de sombras",
+  "nota": "4.9",
+  "vendas": 2637,
+  "beneficio": "Dá pra fazer make do dia e da noite com uma só.",
+  "data": "2026-12-13T12:18:34.473666+00:00"
+ },
+ {
+  "num": 33,
+  "nome": "Óleo Nutritivo 3 Em 1 Ox Nutre 120ml",
+  "preco": 28.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lm-mvhtvo39eaypf8",
+  "link": "https://s.shopee.com.br/4LLgHzvfKc",
+  "termo": "óleo capilar",
+  "nota": "4.9",
+  "vendas": 11889,
+  "beneficio": "Pontas macias e sem frizz.",
+  "data": "2026-12-13T12:18:34.473660+00:00"
+ },
+ {
+  "num": 32,
+  "nome": "Creme Hidratante Facial 5% Manteiga",
+  "preco": 39.13,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-maa1iap089dl6d",
+  "link": "https://s.shopee.com.br/AUwJdKTn0r",
+  "termo": "hidratante corporal",
+  "nota": "4.9",
+  "vendas": 7333,
+  "beneficio": "Pele macia e cheirosa o dia inteiro.",
+  "data": "2026-12-13T12:18:34.473641+00:00"
+ },
+ {
   "num": 31,
   "nome": "Violeta Pó Compacto Fixador",
   "preco": 29.99,
