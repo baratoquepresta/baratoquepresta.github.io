@@ -1,5 +1,53 @@
 [
  {
+  "num": 58,
+  "nome": "Creme para Pentear Multifuncional",
+  "preco": 12.83,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-8258u-msbwuxmc5dl2c9",
+  "link": "https://s.shopee.com.br/AUwN1QqVoJ",
+  "termo": "creme de pentear",
+  "nota": "4.9",
+  "vendas": 5190,
+  "beneficio": "Cachos definidos e sem frizz.",
+  "data": "2026-12-15T15:18:15.053364+00:00"
+ },
+ {
+  "num": 57,
+  "nome": "Água Micelar Ácido Salicílico Pele",
+  "preco": 12.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820mg-mopv3fyhnocm52",
+  "link": "https://s.shopee.com.br/9AQzQyqhsX",
+  "termo": "água micelar",
+  "nota": "4.9",
+  "vendas": 414,
+  "beneficio": "Limpeza suave pra pele sensível.",
+  "data": "2026-12-15T15:18:15.053360+00:00"
+ },
+ {
+  "num": 56,
+  "nome": "NIVEA Hidratante Desodorante Beleza",
+  "preco": 16.92,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfnb5uf0o9vk1c",
+  "link": "https://s.shopee.com.br/6q34egrGtX",
+  "termo": "hidratante corporal",
+  "nota": "4.9",
+  "vendas": 7937,
+  "beneficio": "Pele macia e cheirosa o dia inteiro.",
+  "data": "2026-12-15T15:18:15.053354+00:00"
+ },
+ {
+  "num": 55,
+  "nome": "3d Hydra Lipgloss Kiko Milano",
+  "preco": 20.88,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5fu59n5bpe8b4",
+  "link": "https://s.shopee.com.br/5fr7GXrJTg",
+  "termo": "gloss labial",
+  "nota": "4.9",
+  "vendas": 8289,
+  "beneficio": "Boca brilhante e com efeito de volume.",
+  "data": "2026-12-15T15:18:15.053333+00:00"
+ },
+ {
   "num": 54,
   "nome": "Corretivo para a Area dos Olhos Ruby",
   "preco": 17.77,
