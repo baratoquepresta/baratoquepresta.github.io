@@ -1,5 +1,17 @@
 [
  {
+  "num": 65,
+  "nome": "Koloss batom lipstick 150 - rosa tea",
+  "preco": 19.25,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lj-mtu3kwtht4aqa6",
+  "link": "https://s.shopee.com.br/5LEISkPloI",
+  "termo": "hidratante corporal",
+  "nota": "4.9",
+  "vendas": 4482,
+  "beneficio": "Pele macia e cheirosa o dia inteiro.",
+  "data": "2026-12-16T15:16:13.264251+00:00"
+ },
+ {
   "num": 64,
   "nome": "Esfoliantes Corporal Corpo e Rosto",
   "preco": 14.97,
@@ -706,17 +718,5 @@
   "vendas": 21845,
   "beneficio": "Pele macia e cheirosa o dia inteiro.",
   "data": "2026-12-10T15:17:37.144302+00:00"
- },
- {
-  "num": 5,
-  "nome": "Mascara De Cilios Melu Ruby Rose Rimel",
-  "preco": 11.99,
-  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m36oq3afyevv79",
-  "link": "https://s.shopee.com.br/3g5tXiJvv9",
-  "termo": "máscara de cílios",
-  "nota": "4.9",
-  "vendas": 8886,
-  "beneficio": "Cílios lá em cima em uma passada só.",
-  "data": "2026-12-09T23:45:19.355453+00:00"
  }
 ]
