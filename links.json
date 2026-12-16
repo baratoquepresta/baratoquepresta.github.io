@@ -1,5 +1,53 @@
 [
  {
+  "num": 69,
+  "nome": "Máscara Para Cílios A Prova D Água 2",
+  "preco": 12.87,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-820mb-mo3xmh8r0gsj3a",
+  "link": "https://s.shopee.com.br/30qOFXeLGD",
+  "termo": "máscara de cílios",
+  "nota": "4.9",
+  "vendas": 3105,
+  "beneficio": "Olhar marcado sem esforço.",
+  "data": "2026-12-16T23:48:25.971357+00:00"
+ },
+ {
+  "num": 68,
+  "nome": "Esmalte em Gel Coleção Infinito Glow",
+  "preco": 22.98,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820m0-msoqeoo02ayu81",
+  "link": "https://s.shopee.com.br/9fNIBnAhT3",
+  "termo": "esmalte",
+  "nota": "5",
+  "vendas": 3239,
+  "beneficio": "Unha feita em casa com cara de salão.",
+  "data": "2026-12-16T23:48:25.971351+00:00"
+ },
+ {
+  "num": 67,
+  "nome": "6/12/18/24 Touca de Cetim + Escova",
+  "preco": 37.8,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81zuf-mkpsy3vgu2gzbf",
+  "link": "https://s.shopee.com.br/AAJYmi4KPC",
+  "termo": "touca de cetim",
+  "nota": "4.9",
+  "vendas": 3634,
+  "beneficio": "Acorda com menos frizz.",
+  "data": "2026-12-16T23:48:25.971345+00:00"
+ },
+ {
+  "num": 66,
+  "nome": "Rice Água Micelar de Arroz Kokeshi",
+  "preco": 49.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lu-mq7mekvzr7y973",
+  "link": "https://s.shopee.com.br/115JrrU0tn",
+  "termo": "água micelar",
+  "nota": "4.9",
+  "vendas": 420,
+  "beneficio": "Tira a make sem esfregar.",
+  "data": "2026-12-16T23:48:25.971322+00:00"
+ },
+ {
   "num": 65,
   "nome": "Koloss batom lipstick 150 - rosa tea",
   "preco": 19.25,
@@ -670,53 +718,5 @@
   "vendas": 12188,
   "beneficio": "Cheirinho gostoso que dura.",
   "data": "2026-12-10T23:47:41.238679+00:00"
- },
- {
-  "num": 9,
-  "nome": "2 Óleos Extraordinário Elseve 100ml",
-  "preco": 69.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820ly-mw64h30g6cchb9",
-  "link": "https://s.shopee.com.br/AUwFbwJdhI",
-  "termo": "óleo capilar",
-  "nota": "5",
-  "vendas": 47438,
-  "beneficio": "Brilho no cabelo com poucas gotas.",
-  "data": "2026-12-10T23:47:41.238659+00:00"
- },
- {
-  "num": 8,
-  "nome": "Oil Tint BT Coca-Cola - Bruna Tavares",
-  "preco": 34.99,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-8260p-mlw8fmxkwkjpc6",
-  "link": "https://s.shopee.com.br/8VB9zCz6Yi",
-  "termo": "lip tint",
-  "nota": "5",
-  "vendas": 733,
-  "beneficio": "Boca com cor de saúde o dia inteiro.",
-  "data": "2026-12-10T15:17:37.144327+00:00"
- },
- {
-  "num": 7,
-  "nome": "Creme Para Pentear Definição Natural",
-  "preco": 37.55,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lt-mpwvif6l0pvl1d",
-  "link": "https://s.shopee.com.br/9pgYFiwKPV",
-  "termo": "creme de pentear",
-  "nota": "4.9",
-  "vendas": 10936,
-  "beneficio": "Cachos definidos e sem frizz.",
-  "data": "2026-12-10T15:17:37.144322+00:00"
- },
- {
-  "num": 6,
-  "nome": "NIVEA Loção Hidratante Milk Pele Seca",
-  "preco": 48.98,
-  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfmtgifiz28707",
-  "link": "https://s.shopee.com.br/30qE7ADbzl",
-  "termo": "hidratante corporal",
-  "nota": "5",
-  "vendas": 21845,
-  "beneficio": "Pele macia e cheirosa o dia inteiro.",
-  "data": "2026-12-10T15:17:37.144302+00:00"
  }
 ]
