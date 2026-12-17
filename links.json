@@ -1,5 +1,41 @@
 [
  {
+  "num": 72,
+  "nome": "Envelope de Esterilização 9cm x23cm",
+  "preco": 13.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf5jyi7a29s672",
+  "link": "https://s.shopee.com.br/4LLmfTD3P4",
+  "termo": "manicure",
+  "nota": "5",
+  "vendas": 3999,
+  "beneficio": "Economia de salão todo mês.",
+  "data": "2026-12-17T12:17:43.728111+00:00"
+ },
+ {
+  "num": 71,
+  "nome": "DAGUAN Acessórios de Skincare Spa",
+  "preco": 16.99,
+  "img": "https://cf.shopee.com.br/file/br-11134201-820mc-mqxmu461jdhj88",
+  "link": "https://s.shopee.com.br/7VIoRHwbBt",
+  "termo": "faixa skincare",
+  "nota": "4.9",
+  "vendas": 572,
+  "beneficio": "Segura o cabelo na hora do skincare.",
+  "data": "2026-12-17T12:17:43.728107+00:00"
+ },
+ {
+  "num": 70,
+  "nome": "Corretivo Natura Una Cobertura Extrema",
+  "preco": 62.9,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-820nd-mnkhyugbycqsec",
+  "link": "https://s.shopee.com.br/115KhLC8EB",
+  "termo": "corretivo",
+  "nota": "5",
+  "vendas": 2846,
+  "beneficio": "Cobre bem e fica natural.",
+  "data": "2026-12-17T12:17:43.728089+00:00"
+ },
+ {
   "num": 69,
   "nome": "Máscara Para Cílios A Prova D Água 2",
   "preco": 12.87,
@@ -682,41 +718,5 @@
   "vendas": 2755,
   "beneficio": "Cabelo pronto em minutos.",
   "data": "2026-12-11T12:18:04.725995+00:00"
- },
- {
-  "num": 12,
-  "nome": "Mascara Teia Hidratação Ouro",
-  "preco": 38.97,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lg-mu3hyk13qarmf7",
-  "link": "https://s.shopee.com.br/8po1uDrIYr",
-  "termo": "máscara capilar",
-  "nota": "4.9",
-  "vendas": 11918,
-  "beneficio": "Hidratação de salão em casa.",
-  "data": "2026-12-11T03:58:45.489992+00:00"
- },
- {
-  "num": 11,
-  "nome": "Caneta Francesinha de Salão",
-  "preco": 9.88,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820m5-mtvxq52odszl71",
-  "link": "https://s.shopee.com.br/6AnGRynP7R",
-  "termo": "delineador",
-  "nota": "4.8",
-  "vendas": 4349,
-  "beneficio": "Traço fininho e preciso.",
-  "data": "2026-12-10T23:47:41.238685+00:00"
- },
- {
-  "num": 10,
-  "nome": "Body splash feminino arabe ayra 100ml",
-  "preco": 25.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-  "link": "https://s.shopee.com.br/3g5vTNs2Xo",
-  "termo": "body splash",
-  "nota": "4.8",
-  "vendas": 12188,
-  "beneficio": "Cheirinho gostoso que dura.",
-  "data": "2026-12-10T23:47:41.238679+00:00"
  }
 ]
