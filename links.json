@@ -1,5 +1,41 @@
 [
  {
+  "num": 76,
+  "nome": "Óleo Vegetal Cachos 60ml",
+  "preco": 18.9,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-825aw-mr6bgq0vuryf07",
+  "link": "https://s.shopee.com.br/3VmgRKCsob",
+  "termo": "óleo capilar",
+  "nota": "4.9",
+  "vendas": 5988,
+  "beneficio": "Brilho no cabelo com poucas gotas.",
+  "data": "2026-12-17T23:47:06.056220+00:00"
+ },
+ {
+  "num": 75,
+  "nome": "Máscara de Cílios Lavável, Longa",
+  "preco": 44.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820la-mt5jyzj5gvesf1",
+  "link": "https://s.shopee.com.br/AKd0ZsiXR4",
+  "termo": "máscara de cílios",
+  "nota": "4.9",
+  "vendas": 2361,
+  "beneficio": "Cílios lá em cima em uma passada só.",
+  "data": "2026-12-17T23:47:06.056214+00:00"
+ },
+ {
+  "num": 74,
+  "nome": "Hidratante facial calming cream",
+  "preco": 46.99,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-8259l-mwq2xu7l5vk823",
+  "link": "https://s.shopee.com.br/907czQesqt",
+  "termo": "hidratante facial",
+  "nota": "5",
+  "vendas": 5884,
+  "beneficio": "Básico que não pode faltar na rotina.",
+  "data": "2026-12-17T23:47:06.056193+00:00"
+ },
+ {
   "num": 73,
   "nome": "SKIN1004 madagascar centella ampoule",
   "preco": 47.98,
@@ -682,41 +718,5 @@
   "vendas": 3651,
   "beneficio": "Tira as células mortas sem agredir.",
   "data": "2026-12-11T15:17:22.081589+00:00"
- },
- {
-  "num": 16,
-  "nome": "Esmalte Metalizado Efeito Gel Seca Sem",
-  "preco": 14.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyksbjvcm17981",
-  "link": "https://s.shopee.com.br/2gDP7639zz",
-  "termo": "esmalte",
-  "nota": "4.9",
-  "vendas": 8661,
-  "beneficio": "Unha feita em casa com cara de salão.",
-  "data": "2026-12-11T12:18:04.726024+00:00"
- },
- {
-  "num": 15,
-  "nome": "3 itens skincare babasoul babalu tutti",
-  "preco": 24.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820l9-mtjux1b7czy9b1",
-  "link": "https://s.shopee.com.br/2qWpJOyC7b",
-  "termo": "água micelar",
-  "nota": "4.9",
-  "vendas": 796,
-  "beneficio": "Limpeza suave pra pele sensível.",
-  "data": "2026-12-11T12:18:04.726020+00:00"
- },
- {
-  "num": 14,
-  "nome": "Body Splash Corporal Cheiro de Rica N2",
-  "preco": 24.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820m2-mtquf9epl34371",
-  "link": "https://s.shopee.com.br/2LaYiTrEKk",
-  "termo": "body splash",
-  "nota": "4.8",
-  "vendas": 4543,
-  "beneficio": "Perfume leve pro dia a dia.",
-  "data": "2026-12-11T12:18:04.726015+00:00"
  }
 ]
