@@ -1,5 +1,41 @@
 [
  {
+  "num": 79,
+  "nome": "Pó Compacto Faces Fenzza - Efeito",
+  "preco": 12.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwxm96k1i7cv70",
+  "link": "https://s.shopee.com.br/9AR41GL1AE",
+  "termo": "pó compacto",
+  "nota": "4.9",
+  "vendas": 2004,
+  "beneficio": "Cabe na bolsa pra retocar o dia todo.",
+  "data": "2026-12-18T12:19:05.556290+00:00"
+ },
+ {
+  "num": 78,
+  "nome": "NIVEA Loção Deo-Hidratante Corporal",
+  "preco": 14.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820mg-mvd73jaf356pc5",
+  "link": "https://s.shopee.com.br/qlw5wlzyu",
+  "termo": "hidratante corporal",
+  "nota": "4.9",
+  "vendas": 7579,
+  "beneficio": "Pele macia e cheirosa o dia inteiro.",
+  "data": "2026-12-18T12:19:05.556284+00:00"
+ },
+ {
+  "num": 77,
+  "nome": "Máscara Matizadora todecacho Vermelho",
+  "preco": 27.0,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-82586-muxmke88mh388f",
+  "link": "https://s.shopee.com.br/9fNKcB63M5",
+  "termo": "máscara capilar",
+  "nota": "4.9",
+  "vendas": 6094,
+  "beneficio": "Hidratação de salão em casa.",
+  "data": "2026-12-18T12:19:05.556264+00:00"
+ },
+ {
   "num": 76,
   "nome": "Óleo Vegetal Cachos 60ml",
   "preco": 18.9,
@@ -682,41 +718,5 @@
   "vendas": 3825,
   "beneficio": "Remove até a make à prova d'água.",
   "data": "2026-12-11T23:46:29.594736+00:00"
- },
- {
-  "num": 19,
-  "nome": "100 Esponjas + Aplicador metálico",
-  "preco": 11.4,
-  "img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhdq12qdslf4d",
-  "link": "https://s.shopee.com.br/9V3jRypi3Z",
-  "termo": "manicure",
-  "nota": "5",
-  "vendas": 10301,
-  "beneficio": "Economia de salão todo mês.",
-  "data": "2026-12-11T15:17:22.081615+00:00"
- },
- {
-  "num": 18,
-  "nome": "Mousse Demaquilante Facial Sabonete",
-  "preco": 14.5,
-  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lq4q537vkilbf8",
-  "link": "https://s.shopee.com.br/6L6hg9xIQs",
-  "termo": "sabonete facial",
-  "nota": "4.9",
-  "vendas": 2580,
-  "beneficio": "Limpa sem ressecar.",
-  "data": "2026-12-11T15:17:22.081609+00:00"
- },
- {
-  "num": 17,
-  "nome": "5 a 15 Buchas de Banho Corporal",
-  "preco": 18.81,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lg-mt4apyvswiyu80",
-  "link": "https://s.shopee.com.br/AKcqRVZL1K",
-  "termo": "esfoliante corporal",
-  "nota": "5",
-  "vendas": 3651,
-  "beneficio": "Tira as células mortas sem agredir.",
-  "data": "2026-12-11T15:17:22.081589+00:00"
  }
 ]
