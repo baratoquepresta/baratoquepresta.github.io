@@ -1,5 +1,41 @@
 [
  {
+  "num": 93,
+  "nome": "1/2/3 Pçs Caneta De Moagem De Quartzo",
+  "preco": 7.9,
+  "img": "https://cf.shopee.com.br/file/br-11134201-820m9-mqyo0bdrco3p3d",
+  "link": "https://s.shopee.com.br/gSYFuSc1Z",
+  "termo": "manicure",
+  "nota": "4.7",
+  "vendas": 8061,
+  "beneficio": "Tudo pra fazer a unha em casa.",
+  "data": "2026-12-19T23:48:43.738786+00:00"
+ },
+ {
+  "num": 92,
+  "nome": "Touca/Gorro de Dormir de Cetim com Aba",
+  "preco": 11.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1mtcagefx8o8b",
+  "link": "https://s.shopee.com.br/gSYFuNnef",
+  "termo": "touca de cetim",
+  "nota": "4.8",
+  "vendas": 5181,
+  "beneficio": "Acorda com menos frizz.",
+  "data": "2026-12-19T23:48:43.738780+00:00"
+ },
+ {
+  "num": 91,
+  "nome": "Sabonete Liquido Higienizante Facial",
+  "preco": 29.99,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-7rd5x-lw92o1fxan9c40",
+  "link": "https://s.shopee.com.br/7VIsOSpOns",
+  "termo": "sabonete facial",
+  "nota": "4.9",
+  "vendas": 1534,
+  "beneficio": "Limpa sem ressecar.",
+  "data": "2026-12-19T23:48:43.738759+00:00"
+ },
+ {
   "num": 90,
   "nome": "Body Splash Cabelo e Corpo Xêrosa",
   "preco": 27.1,
@@ -682,41 +718,5 @@
   "vendas": 2637,
   "beneficio": "Dá pra fazer make do dia e da noite com uma só.",
   "data": "2026-12-13T12:18:34.473666+00:00"
- },
- {
-  "num": 33,
-  "nome": "Óleo Nutritivo 3 Em 1 Ox Nutre 120ml",
-  "preco": 28.99,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lm-mvhtvo39eaypf8",
-  "link": "https://s.shopee.com.br/4LLgHzvfKc",
-  "termo": "óleo capilar",
-  "nota": "4.9",
-  "vendas": 11889,
-  "beneficio": "Pontas macias e sem frizz.",
-  "data": "2026-12-13T12:18:34.473660+00:00"
- },
- {
-  "num": 32,
-  "nome": "Creme Hidratante Facial 5% Manteiga",
-  "preco": 39.13,
-  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-maa1iap089dl6d",
-  "link": "https://s.shopee.com.br/AUwJdKTn0r",
-  "termo": "hidratante corporal",
-  "nota": "4.9",
-  "vendas": 7333,
-  "beneficio": "Pele macia e cheirosa o dia inteiro.",
-  "data": "2026-12-13T12:18:34.473641+00:00"
- },
- {
-  "num": 31,
-  "nome": "Violeta Pó Compacto Fixador",
-  "preco": 29.99,
-  "img": "https://cf.shopee.com.br/file/br-11134201-7r98o-mcbvmwwk696314",
-  "link": "https://s.shopee.com.br/AKcsbPh9Oo",
-  "termo": "pó compacto",
-  "nota": "4.8",
-  "vendas": 2986,
-  "beneficio": "Cabe na bolsa pra retocar o dia todo.",
-  "data": "2026-12-12T23:47:14.716672+00:00"
  }
 ]
