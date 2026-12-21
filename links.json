@@ -1,5 +1,65 @@
 [
  {
+  "num": 108,
+  "nome": "Esmalte em Gel Renda Lirio 12ml",
+  "preco": 11.79,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lp-muuo5p8sn4sha5",
+  "link": "https://s.shopee.com.br/8VBS0jO45m",
+  "termo": "esmalte",
+  "nota": "4.9",
+  "vendas": 2479,
+  "beneficio": "Cor bonita e boa duração.",
+  "data": "2026-12-21T12:17:30.304621+00:00"
+ },
+ {
+  "num": 107,
+  "nome": "Água Micelar 10 em 1 Efeito Matte,",
+  "preco": 13.52,
+  "img": "https://cf.shopee.com.br/file/br-11134201-820ls-mwuvyajmp4aqa3",
+  "link": "https://s.shopee.com.br/9AR8nxCNsl",
+  "termo": "água micelar",
+  "nota": "4.9",
+  "vendas": 316,
+  "beneficio": "Tira a make sem esfregar.",
+  "data": "2026-12-21T12:17:30.304612+00:00"
+ },
+ {
+  "num": 106,
+  "nome": "Batom Creamy Matte Glass Ruby Rose",
+  "preco": 13.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj912lomwao61d",
+  "link": "https://s.shopee.com.br/2BHOT5Z77c",
+  "termo": "batom matte",
+  "nota": "4.8",
+  "vendas": 2717,
+  "beneficio": "Um batom pra todas as ocasiões.",
+  "data": "2026-12-21T12:17:30.304609+00:00"
+ },
+ {
+  "num": 105,
+  "nome": "NIVEA Creme Hidratante Lata 29g",
+  "preco": 17.49,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mea2rye0piwz82",
+  "link": "https://s.shopee.com.br/6q3E1f84I2",
+  "termo": "hidratante corporal",
+  "nota": "4.9",
+  "vendas": 6044,
+  "beneficio": "Pele macia e cheirosa o dia inteiro.",
+  "data": "2026-12-21T12:17:30.304605+00:00"
+ },
+ {
+  "num": 104,
+  "nome": "Amend Essencial Acidificante Máscara",
+  "preco": 39.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1e4r99socpsae",
+  "link": "https://s.shopee.com.br/6VQNd35HUB",
+  "termo": "máscara capilar",
+  "nota": "5",
+  "vendas": 4100,
+  "beneficio": "Hidratação de salão em casa.",
+  "data": "2026-12-21T12:17:30.304584+00:00"
+ },
+ {
   "num": 103,
   "nome": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
   "preco": 26.5,
@@ -658,65 +718,5 @@
   "vendas": 554,
   "beneficio": "Fofinha e prática.",
   "data": "2026-12-14T15:19:36.154865+00:00"
- },
- {
-  "num": 48,
-  "nome": "Body splash feminino arabe amber",
-  "preco": 24.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lk-mukoqlfbx98j53",
-  "link": "https://s.shopee.com.br/6L6mSqgCuA",
-  "termo": "body splash",
-  "nota": "4.8",
-  "vendas": 3067,
-  "beneficio": "Perfume leve pro dia a dia.",
-  "data": "2026-12-14T15:19:36.154858+00:00"
- },
- {
-  "num": 47,
-  "nome": "Hidratação ouro marroquino efeito teia",
-  "preco": 39.9,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-8259h-mvrwlketvcw589",
-  "link": "https://s.shopee.com.br/3qPRUFlShr",
-  "termo": "óleo capilar",
-  "nota": "4.9",
-  "vendas": 30334,
-  "beneficio": "Brilho no cabelo com poucas gotas.",
-  "data": "2026-12-14T15:19:36.154835+00:00"
- },
- {
-  "num": 46,
-  "nome": "200Un Lixa de Unha Mini 8cm PARDA",
-  "preco": 10.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcljyfcffglc4",
-  "link": "https://s.shopee.com.br/1qeMuCUO87",
-  "termo": "manicure",
-  "nota": "4.9",
-  "vendas": 5178,
-  "beneficio": "Tudo pra fazer a unha em casa.",
-  "data": "2026-12-14T12:17:26.236744+00:00"
- },
- {
-  "num": 45,
-  "nome": "3 Toucas de Cetim Faixa Larga Não",
-  "preco": 15.98,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-822zf-mo9gdxbx8b9qa2",
-  "link": "https://s.shopee.com.br/1gKwhtQHL2",
-  "termo": "touca de cetim",
-  "nota": "4.8",
-  "vendas": 4796,
-  "beneficio": "Acorda com menos frizz.",
-  "data": "2026-12-14T12:17:26.236738+00:00"
- },
- {
-  "num": 44,
-  "nome": "Hidrabene Protetor Solar Clareador",
-  "preco": 39.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820m1-mvp0dwbg6jgg0a",
-  "link": "https://s.shopee.com.br/1gKwhtHxdy",
-  "termo": "skin care",
-  "nota": "4.9",
-  "vendas": 26228,
-  "beneficio": "Rotina de cuidado sem gastar muito.",
-  "data": "2026-12-14T12:17:26.236719+00:00"
  }
 ]
