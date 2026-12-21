@@ -1,5 +1,41 @@
 [
  {
+  "num": 112,
+  "nome": "4 Body Splash Árabe Importado Luxury",
+  "preco": 59.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lm-mlnjovwekr2dd2",
+  "link": "https://s.shopee.com.br/907jN0bILZ",
+  "termo": "body splash",
+  "nota": "4.7",
+  "vendas": 2861,
+  "beneficio": "Perfume leve pro dia a dia.",
+  "data": "2026-12-21T23:48:19.727983+00:00"
+ },
+ {
+  "num": 111,
+  "nome": "Skin Care Completo Rosa Mosqueta",
+  "preco": 62.9,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-8259c-msee01glajuxe5",
+  "link": "https://s.shopee.com.br/3LTMcasT5R",
+  "termo": "água micelar",
+  "nota": "4.9",
+  "vendas": 358,
+  "beneficio": "Limpeza suave pra pele sensível.",
+  "data": "2026-12-21T23:48:19.727976+00:00"
+ },
+ {
+  "num": 110,
+  "nome": "Elseve colágeno lifter sh + cond",
+  "preco": 79.99,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-8262w-mke65orrfgg5fe",
+  "link": "https://s.shopee.com.br/8AYcNTVfTK",
+  "termo": "leave-in",
+  "nota": "4.9",
+  "vendas": 2602,
+  "beneficio": "Desembaraça e protege do calor.",
+  "data": "2026-12-21T23:48:19.727955+00:00"
+ },
+ {
   "num": 109,
   "nome": "Creme para Pentear Cachos Ostentação",
   "preco": 37.5,
@@ -682,41 +718,5 @@
   "vendas": 6676,
   "beneficio": "Brilho no cabelo com poucas gotas.",
   "data": "2026-12-15T12:18:20.431109+00:00"
- },
- {
-  "num": 52,
-  "nome": "04 Body Splash ARABE SOUL 200ml",
-  "preco": 49.89,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820m4-moimwija68064c",
-  "link": "https://s.shopee.com.br/7VIlFViS7G",
-  "termo": "body splash",
-  "nota": "4.8",
-  "vendas": 3809,
-  "beneficio": "Perfume leve pro dia a dia.",
-  "data": "2026-12-15T12:18:20.431086+00:00"
- },
- {
-  "num": 51,
-  "nome": "Dupla Renovadores Faciais Kokeshi Pele",
-  "preco": 39.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6",
-  "link": "https://s.shopee.com.br/BW9gVyKVY",
-  "termo": "hidratante facial",
-  "nota": "4.9",
-  "vendas": 9357,
-  "beneficio": "Pele macia o dia inteiro, sem sensação grudenta.",
-  "data": "2026-12-14T23:46:29.575237+00:00"
- },
- {
-  "num": 50,
-  "nome": "Máscara de Cílios Boca Rosa Payot Meu",
-  "preco": 15.88,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820m9-mukfqnh4dl3580",
-  "link": "https://s.shopee.com.br/5Aup4hxVIp",
-  "termo": "máscara de cílios",
-  "nota": "4.9",
-  "vendas": 2974,
-  "beneficio": "Olhar marcado sem esforço.",
-  "data": "2026-12-14T15:19:36.154869+00:00"
  }
 ]
