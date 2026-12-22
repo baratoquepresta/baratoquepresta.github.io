@@ -1,5 +1,41 @@
 [
  {
+  "num": 118,
+  "nome": "1pc Profissional De Aço Inoxidável",
+  "preco": 10.99,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-81zww-milv72plxkp012",
+  "link": "https://s.shopee.com.br/5Av1poaYhY",
+  "termo": "manicure",
+  "nota": "4.8",
+  "vendas": 6075,
+  "beneficio": "Economia de salão todo mês.",
+  "data": "2026-12-22T15:18:06.322419+00:00"
+ },
+ {
+  "num": 117,
+  "nome": "Touca de Cetim Ant Frizz Com Faixa",
+  "preco": 12.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-me2grmes8v7m7f",
+  "link": "https://s.shopee.com.br/70Mg1BKqie",
+  "termo": "touca de cetim",
+  "nota": "4.8",
+  "vendas": 4365,
+  "beneficio": "Cabelo protegido enquanto você dorme.",
+  "data": "2026-12-22T15:18:06.322414+00:00"
+ },
+ {
+  "num": 116,
+  "nome": "Facial Kokeshi Completo 3 Passos",
+  "preco": 66.32,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
+  "link": "https://s.shopee.com.br/AUwYBc3C2q",
+  "termo": "skin care",
+  "nota": "4.9",
+  "vendas": 12883,
+  "beneficio": "Pele cuidada com pouco.",
+  "data": "2026-12-22T15:18:06.322392+00:00"
+ },
+ {
   "num": 115,
   "nome": "Magic X&D Remover Removedor",
   "preco": 17.5,
@@ -682,41 +718,5 @@
   "vendas": 24672,
   "beneficio": "Pontas macias e sem frizz.",
   "data": "2026-12-15T23:48:36.880841+00:00"
- },
- {
-  "num": 58,
-  "nome": "Creme para Pentear Multifuncional",
-  "preco": 12.83,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-8258u-msbwuxmc5dl2c9",
-  "link": "https://s.shopee.com.br/AUwN1QqVoJ",
-  "termo": "creme de pentear",
-  "nota": "4.9",
-  "vendas": 5190,
-  "beneficio": "Cachos definidos e sem frizz.",
-  "data": "2026-12-15T15:18:15.053364+00:00"
- },
- {
-  "num": 57,
-  "nome": "Água Micelar Ácido Salicílico Pele",
-  "preco": 12.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820mg-mopv3fyhnocm52",
-  "link": "https://s.shopee.com.br/9AQzQyqhsX",
-  "termo": "água micelar",
-  "nota": "4.9",
-  "vendas": 414,
-  "beneficio": "Limpeza suave pra pele sensível.",
-  "data": "2026-12-15T15:18:15.053360+00:00"
- },
- {
-  "num": 56,
-  "nome": "NIVEA Hidratante Desodorante Beleza",
-  "preco": 16.92,
-  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfnb5uf0o9vk1c",
-  "link": "https://s.shopee.com.br/6q34egrGtX",
-  "termo": "hidratante corporal",
-  "nota": "4.9",
-  "vendas": 7937,
-  "beneficio": "Pele macia e cheirosa o dia inteiro.",
-  "data": "2026-12-15T15:18:15.053354+00:00"
  }
 ]
