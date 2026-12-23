@@ -1,5 +1,53 @@
 [
  {
+  "num": 125,
+  "nome": "Corretivo Líquido Cobertura Leve Melu",
+  "preco": 10.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m36ogaa9vd4lf1",
+  "link": "https://s.shopee.com.br/LpnfrezF4",
+  "termo": "corretivo",
+  "nota": "4.9",
+  "vendas": 3683,
+  "beneficio": "Some com a olheira em segundos.",
+  "data": "2026-12-23T15:18:00.218868+00:00"
+ },
+ {
+  "num": 124,
+  "nome": "Óleo Extraordinário 100ml NEW HAIR",
+  "preco": 27.49,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lf-mlm4terbm0p074",
+  "link": "https://s.shopee.com.br/2VuIFqO4ri",
+  "termo": "máscara capilar",
+  "nota": "4.9",
+  "vendas": 3926,
+  "beneficio": "Hidratação de salão em casa.",
+  "data": "2026-12-23T15:18:00.218865+00:00"
+ },
+ {
+  "num": 123,
+  "nome": "Body Splash Xêrosa Poder das Divas",
+  "preco": 28.67,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-825av-muxsf7vadm9w02",
+  "link": "https://s.shopee.com.br/3LTPFNGVKy",
+  "termo": "body splash",
+  "nota": "4.9",
+  "vendas": 2065,
+  "beneficio": "Cheirinho gostoso que dura.",
+  "data": "2026-12-23T15:18:00.218860+00:00"
+ },
+ {
+  "num": 122,
+  "nome": "Principia Kit Protetor Solar PS-01 FPS",
+  "preco": 69.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820la-mmt07g0rint06e",
+  "link": "https://s.shopee.com.br/8AYf0FtdSe",
+  "termo": "protetor solar facial",
+  "nota": "4.9",
+  "vendas": 4754,
+  "beneficio": "Aquele que você usa todo dia sem preguiça.",
+  "data": "2026-12-23T15:18:00.218838+00:00"
+ },
+ {
   "num": 121,
   "nome": "Máscara Para Cílios A Prova D Água 2",
   "preco": 12.88,
@@ -670,53 +718,5 @@
   "vendas": 420,
   "beneficio": "Tira a make sem esfregar.",
   "data": "2026-12-16T23:48:25.971322+00:00"
- },
- {
-  "num": 65,
-  "nome": "Koloss batom lipstick 150 - rosa tea",
-  "preco": 19.25,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lj-mtu3kwtht4aqa6",
-  "link": "https://s.shopee.com.br/5LEISkPloI",
-  "termo": "hidratante corporal",
-  "nota": "4.9",
-  "vendas": 4482,
-  "beneficio": "Pele macia e cheirosa o dia inteiro.",
-  "data": "2026-12-16T15:16:13.264251+00:00"
- },
- {
-  "num": 64,
-  "nome": "Esfoliantes Corporal Corpo e Rosto",
-  "preco": 14.97,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-825a8-mth0hj3vbhfm2f",
-  "link": "https://s.shopee.com.br/1gKztiZ5XU",
-  "termo": "esfoliante corporal",
-  "nota": "4.9",
-  "vendas": 2402,
-  "beneficio": "Pele lisinha logo no primeiro uso.",
-  "data": "2026-12-16T12:17:50.347512+00:00"
- },
- {
-  "num": 63,
-  "nome": "Água Micelar Purificante 5 em 1, Limpa",
-  "preco": 35.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820le-mpjh74cnm9dt6f",
-  "link": "https://s.shopee.com.br/5qAYrNAUmy",
-  "termo": "água micelar",
-  "nota": "5",
-  "vendas": 504,
-  "beneficio": "Limpeza suave pra pele sensível.",
-  "data": "2026-12-16T12:17:50.347507+00:00"
- },
- {
-  "num": 62,
-  "nome": "Escova Secadora e Alisadora 3 em 1",
-  "preco": 49.88,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-821fe-mh0k6qkyxb0t04",
-  "link": "https://s.shopee.com.br/80F3RLxmKU",
-  "termo": "escova secadora",
-  "nota": "4.8",
-  "vendas": 4625,
-  "beneficio": "Seca e modela ao mesmo tempo.",
-  "data": "2026-12-16T12:17:50.347489+00:00"
  }
 ]
