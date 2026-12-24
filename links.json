@@ -1,5 +1,53 @@
 [
  {
+  "num": 137,
+  "nome": "XEIJAYI 2 Peças De Esmalte Em Gel",
+  "preco": 19.21,
+  "img": "https://cf.shopee.com.br/file/sg-11134301-7rd71-m6s27vao86myc9",
+  "link": "https://s.shopee.com.br/gSgENYOro",
+  "termo": "esmalte",
+  "nota": "4.9",
+  "vendas": 2176,
+  "beneficio": "Cor bonita e boa duração.",
+  "data": "2026-12-24T23:48:43.851828+00:00"
+ },
+ {
+  "num": 136,
+  "nome": "Leave-in de Tratamento com Reparação",
+  "preco": 19.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lf-mqby276xzshv98",
+  "link": "https://s.shopee.com.br/4LLyb7FyM0",
+  "termo": "leave-in",
+  "nota": "4.9",
+  "vendas": 10786,
+  "beneficio": "Cabelo pronto em minutos.",
+  "data": "2026-12-24T23:48:43.851823+00:00"
+ },
+ {
+  "num": 135,
+  "nome": "NIVEA Hidratante Desodorante Beleza",
+  "preco": 24.48,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-meeeji6olcsg88",
+  "link": "https://s.shopee.com.br/7fcQZEucYa",
+  "termo": "hidratante corporal",
+  "nota": "4.9",
+  "vendas": 2549,
+  "beneficio": "Pele macia e cheirosa o dia inteiro.",
+  "data": "2026-12-24T23:48:43.851818+00:00"
+ },
+ {
+  "num": 134,
+  "nome": "Água Micelar c/ 4,5% de Tensoativos",
+  "preco": 44.59,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mej14rmt9ts17a",
+  "link": "https://s.shopee.com.br/3g6Hnt5Rsa",
+  "termo": "água micelar",
+  "nota": "4.9",
+  "vendas": 300,
+  "beneficio": "Tira a make sem esfregar.",
+  "data": "2026-12-24T23:48:43.851796+00:00"
+ },
+ {
   "num": 133,
   "nome": "Gel para Sobrancelhas Creme e Cera",
   "preco": 15.9,
@@ -670,53 +718,5 @@
   "vendas": 7579,
   "beneficio": "Pele macia e cheirosa o dia inteiro.",
   "data": "2026-12-18T12:19:05.556284+00:00"
- },
- {
-  "num": 77,
-  "nome": "Máscara Matizadora todecacho Vermelho",
-  "preco": 27.0,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-82586-muxmke88mh388f",
-  "link": "https://s.shopee.com.br/9fNKcB63M5",
-  "termo": "máscara capilar",
-  "nota": "4.9",
-  "vendas": 6094,
-  "beneficio": "Hidratação de salão em casa.",
-  "data": "2026-12-18T12:19:05.556264+00:00"
- },
- {
-  "num": 76,
-  "nome": "Óleo Vegetal Cachos 60ml",
-  "preco": 18.9,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-825aw-mr6bgq0vuryf07",
-  "link": "https://s.shopee.com.br/3VmgRKCsob",
-  "termo": "óleo capilar",
-  "nota": "4.9",
-  "vendas": 5988,
-  "beneficio": "Brilho no cabelo com poucas gotas.",
-  "data": "2026-12-17T23:47:06.056220+00:00"
- },
- {
-  "num": 75,
-  "nome": "Máscara de Cílios Lavável, Longa",
-  "preco": 44.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820la-mt5jyzj5gvesf1",
-  "link": "https://s.shopee.com.br/AKd0ZsiXR4",
-  "termo": "máscara de cílios",
-  "nota": "4.9",
-  "vendas": 2361,
-  "beneficio": "Cílios lá em cima em uma passada só.",
-  "data": "2026-12-17T23:47:06.056214+00:00"
- },
- {
-  "num": 74,
-  "nome": "Hidratante facial calming cream",
-  "preco": 46.99,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-8259l-mwq2xu7l5vk823",
-  "link": "https://s.shopee.com.br/907czQesqt",
-  "termo": "hidratante facial",
-  "nota": "5",
-  "vendas": 5884,
-  "beneficio": "Básico que não pode faltar na rotina.",
-  "data": "2026-12-17T23:47:06.056193+00:00"
  }
 ]
