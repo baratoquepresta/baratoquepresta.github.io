@@ -1,5 +1,65 @@
 [
  {
+  "num": 153,
+  "nome": "Esmaltes Tradicional Vênus 8ml",
+  "preco": 5.9,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-824i8-mpryxyfx37y96e",
+  "link": "https://s.shopee.com.br/3BA5zdLO60",
+  "termo": "esmalte",
+  "nota": "4.9",
+  "vendas": 1757,
+  "beneficio": "Unha feita em casa com cara de salão.",
+  "data": "2026-12-27T23:47:14.542640+00:00"
+ },
+ {
+  "num": 152,
+  "nome": "Agua Micelar limpeza facial toque",
+  "preco": 12.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lx-mqnge9ri4ooza0",
+  "link": "https://s.shopee.com.br/5qArAX6ptA",
+  "termo": "água micelar",
+  "nota": "4.9",
+  "vendas": 306,
+  "beneficio": "Tira a make sem esfregar.",
+  "data": "2026-12-27T23:47:14.542637+00:00"
+ },
+ {
+  "num": 151,
+  "nome": "Óleo vegetal capilar Protect Hair 60",
+  "preco": 12.9,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-8259c-mr2fd1jbsxkxd9",
+  "link": "https://s.shopee.com.br/8fV2XjnFaw",
+  "termo": "óleo capilar",
+  "nota": "4.9",
+  "vendas": 3112,
+  "beneficio": "Brilho no cabelo com poucas gotas.",
+  "data": "2026-12-27T23:47:14.542634+00:00"
+ },
+ {
+  "num": 150,
+  "nome": "Perfume Capilar Feminino Cabelo",
+  "preco": 17.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820ln-mseeikjxfxfr4e",
+  "link": "https://s.shopee.com.br/5frQyDucCu",
+  "termo": "body splash",
+  "nota": "4.8",
+  "vendas": 1884,
+  "beneficio": "Cheirinho gostoso que dura.",
+  "data": "2026-12-27T23:47:14.542628+00:00"
+ },
+ {
+  "num": 149,
+  "nome": "Bruna Tavares BT Corretivo Líquido",
+  "preco": 19.8,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfh9b33a6u4l06",
+  "link": "https://s.shopee.com.br/3qPmmqwqom",
+  "termo": "corretivo",
+  "nota": "4.9",
+  "vendas": 2902,
+  "beneficio": "Some com a olheira em segundos.",
+  "data": "2026-12-27T23:47:14.542609+00:00"
+ },
+ {
   "num": 148,
   "nome": "Soro Fisiologico Sorimax 0,9% 500ml",
   "preco": 5.52,
@@ -658,65 +718,5 @@
   "vendas": 5295,
   "beneficio": "Brilho no cabelo com poucas gotas.",
   "data": "2026-12-20T12:18:13.293990+00:00"
- },
- {
-  "num": 93,
-  "nome": "1/2/3 Pçs Caneta De Moagem De Quartzo",
-  "preco": 7.9,
-  "img": "https://cf.shopee.com.br/file/br-11134201-820m9-mqyo0bdrco3p3d",
-  "link": "https://s.shopee.com.br/gSYFuSc1Z",
-  "termo": "manicure",
-  "nota": "4.7",
-  "vendas": 8061,
-  "beneficio": "Tudo pra fazer a unha em casa.",
-  "data": "2026-12-19T23:48:43.738786+00:00"
- },
- {
-  "num": 92,
-  "nome": "Touca/Gorro de Dormir de Cetim com Aba",
-  "preco": 11.99,
-  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1mtcagefx8o8b",
-  "link": "https://s.shopee.com.br/gSYFuNnef",
-  "termo": "touca de cetim",
-  "nota": "4.8",
-  "vendas": 5181,
-  "beneficio": "Acorda com menos frizz.",
-  "data": "2026-12-19T23:48:43.738780+00:00"
- },
- {
-  "num": 91,
-  "nome": "Sabonete Liquido Higienizante Facial",
-  "preco": 29.99,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-7rd5x-lw92o1fxan9c40",
-  "link": "https://s.shopee.com.br/7VIsOSpOns",
-  "termo": "sabonete facial",
-  "nota": "4.9",
-  "vendas": 1534,
-  "beneficio": "Limpa sem ressecar.",
-  "data": "2026-12-19T23:48:43.738759+00:00"
- },
- {
-  "num": 90,
-  "nome": "Body Splash Cabelo e Corpo Xêrosa",
-  "preco": 27.1,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-82582-muxqfzsjwljd5c",
-  "link": "https://s.shopee.com.br/907fPpMUlL",
-  "termo": "body splash",
-  "nota": "4.8",
-  "vendas": 3151,
-  "beneficio": "Perfume leve pro dia a dia.",
-  "data": "2026-12-19T12:17:21.719730+00:00"
- },
- {
-  "num": 89,
-  "nome": "Água Micelar, Antioleosidade",
-  "preco": 54.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lr-mpmlvs98aubk17",
-  "link": "https://s.shopee.com.br/5frDRhQSEw",
-  "termo": "água micelar",
-  "nota": "4.9",
-  "vendas": 313,
-  "beneficio": "Tira a make sem esfregar.",
-  "data": "2026-12-19T12:17:21.719724+00:00"
  }
 ]
