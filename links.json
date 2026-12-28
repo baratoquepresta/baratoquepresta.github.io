@@ -1,5 +1,17 @@
 [
  {
+  "num": 154,
+  "nome": "Batom, Textura Suave, Matte",
+  "preco": 13.99,
+  "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-muoted6y94ay2d",
+  "link": "https://s.shopee.com.br/8AYmmJK56o",
+  "termo": "batom matte",
+  "nota": "4.9",
+  "vendas": 1569,
+  "beneficio": "Cor intensa que dura horas.",
+  "data": "2026-12-28T12:17:00.017403+00:00"
+ },
+ {
   "num": 153,
   "nome": "Esmaltes Tradicional Vênus 8ml",
   "preco": 5.9,
@@ -706,17 +718,5 @@
   "vendas": 1942,
   "beneficio": "Olhar marcado sem esforço.",
   "data": "2026-12-20T12:18:13.294011+00:00"
- },
- {
-  "num": 94,
-  "nome": "S.O.S Hidratação Óleo de Rícino",
-  "preco": 49.25,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820l9-mq80n6l4qkub32",
-  "link": "https://s.shopee.com.br/9fNNnxOWtX",
-  "termo": "óleo capilar",
-  "nota": "4.9",
-  "vendas": 5295,
-  "beneficio": "Brilho no cabelo com poucas gotas.",
-  "data": "2026-12-20T12:18:13.293990+00:00"
  }
 ]
