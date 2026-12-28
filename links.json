@@ -1,5 +1,41 @@
 [
  {
+  "num": 157,
+  "nome": "Ruby Rose Hb-050 Lapis Delineador P",
+  "preco": 16.99,
+  "img": "https://cf.shopee.com.br/file/br-11134201-23030-oyu0r4heegov9c",
+  "link": "https://s.shopee.com.br/907tyCfrbp",
+  "termo": "delineador",
+  "nota": "4.8",
+  "vendas": 3478,
+  "beneficio": "Traço fininho e preciso.",
+  "data": "2026-12-28T15:18:30.174242+00:00"
+ },
+ {
+  "num": 156,
+  "nome": "Body Splash Xêrosa Baunilha Doce 200ml",
+  "preco": 27.1,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-825ap-muxqe93e1qtf1a",
+  "link": "https://s.shopee.com.br/50blCqqcge",
+  "termo": "body splash",
+  "nota": "4.9",
+  "vendas": 1620,
+  "beneficio": "Perfume leve pro dia a dia.",
+  "data": "2026-12-28T15:18:30.174235+00:00"
+ },
+ {
+  "num": 155,
+  "nome": "Óleo Capilar Nutritivo OX Nutre 120ml",
+  "preco": 29.9,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-825b2-mtybxmwwf3m08f",
+  "link": "https://s.shopee.com.br/6L78nIckTh",
+  "termo": "óleo capilar",
+  "nota": "5",
+  "vendas": 2402,
+  "beneficio": "Brilho no cabelo com poucas gotas.",
+  "data": "2026-12-28T15:18:30.174217+00:00"
+ },
+ {
   "num": 154,
   "nome": "Batom, Textura Suave, Matte",
   "preco": 13.99,
@@ -682,41 +718,5 @@
   "vendas": 8971,
   "beneficio": "Hidratação de salão em casa.",
   "data": "2026-12-20T15:17:31.893526+00:00"
- },
- {
-  "num": 97,
-  "nome": "3 Touca Faixa de Cetim Confortável",
-  "preco": 18.8,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820ls-mukoqzvrkbuq48",
-  "link": "https://s.shopee.com.br/9V3xbegcsU",
-  "termo": "faixa skincare",
-  "nota": "4.8",
-  "vendas": 779,
-  "beneficio": "Fofinha e prática.",
-  "data": "2026-12-20T12:18:13.294022+00:00"
- },
- {
-  "num": 96,
-  "nome": "Body Splash Ameixa Negra 200ml BELKIT",
-  "preco": 19.78,
-  "img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk2m1h5v5mgyb1",
-  "link": "https://s.shopee.com.br/6L6vppoHTv",
-  "termo": "body splash",
-  "nota": "4.8",
-  "vendas": 2816,
-  "beneficio": "Perfume leve pro dia a dia.",
-  "data": "2026-12-20T12:18:13.294018+00:00"
- },
- {
-  "num": 95,
-  "nome": "Máscara de Cílios À Prova d Água Longa",
-  "preco": 44.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lc-mt5lvcg7qhvp5f",
-  "link": "https://s.shopee.com.br/3g6AevplrP",
-  "termo": "máscara de cílios",
-  "nota": "4.9",
-  "vendas": 1942,
-  "beneficio": "Olhar marcado sem esforço.",
-  "data": "2026-12-20T12:18:13.294011+00:00"
  }
 ]
