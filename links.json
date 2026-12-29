@@ -1,5 +1,41 @@
 [
  {
+  "num": 163,
+  "nome": "Pente Auxiliar Para Chapinha",
+  "preco": 10.9,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-81zwk-mikiuaa8d98hd3",
+  "link": "https://s.shopee.com.br/70Mqz4OcvK",
+  "termo": "chapinha",
+  "nota": "4.8",
+  "vendas": 9873,
+  "beneficio": "Cabelo liso e alinhado rapidinho.",
+  "data": "2026-12-29T12:18:15.749968+00:00"
+ },
+ {
+  "num": 162,
+  "nome": "pleto Frutas Tropicais Esfoliante",
+  "preco": 24.9,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-7raua-ma31xtoo23ypde",
+  "link": "https://s.shopee.com.br/7VJ7ZzHqIH",
+  "termo": "sabonete facial",
+  "nota": "4.9",
+  "vendas": 1188,
+  "beneficio": "Limpa sem ressecar.",
+  "data": "2026-12-29T12:18:15.749963+00:00"
+ },
+ {
+  "num": 161,
+  "nome": "Body splash masculino barbarius 200ml",
+  "preco": 34.7,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820m0-mukmdt0eigw203",
+  "link": "https://s.shopee.com.br/AUwj9Uy2Ds",
+  "termo": "body splash",
+  "nota": "4.7",
+  "vendas": 2389,
+  "beneficio": "Cheirinho gostoso que dura.",
+  "data": "2026-12-29T12:18:15.749943+00:00"
+ },
+ {
   "num": 160,
   "nome": "Água Micelar Colágeno e Pantenol",
   "preco": 13.79,
@@ -682,41 +718,5 @@
   "vendas": 4100,
   "beneficio": "Hidratação de salão em casa.",
   "data": "2026-12-21T12:17:30.304584+00:00"
- },
- {
-  "num": 103,
-  "nome": "Óleo Nutritivo Ox Nutre 3 em 1 120ml",
-  "preco": 26.5,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820l9-mwq53m66a7sya6",
-  "link": "https://s.shopee.com.br/A00F0djG09",
-  "termo": "óleo capilar",
-  "nota": "4.9",
-  "vendas": 5061,
-  "beneficio": "Pontas macias e sem frizz.",
-  "data": "2026-12-21T00:26:28.839031+00:00"
- },
- {
-  "num": 102,
-  "nome": "Pó Compacto Ultrafino Dailus",
-  "preco": 29.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-md3amaj7ei9t8b",
-  "link": "https://s.shopee.com.br/2LansY3Zjj",
-  "termo": "pó compacto",
-  "nota": "4.9",
-  "vendas": 1974,
-  "beneficio": "Tira o brilho e segura a make.",
-  "data": "2026-12-21T00:26:28.839024+00:00"
- },
- {
-  "num": 101,
-  "nome": "Body splash Hidratante corporal",
-  "preco": 39.89,
-  "img": "https://cf.shopee.com.br/file/br-11134211-820lw-mvmnmlbcopoiaf",
-  "link": "https://s.shopee.com.br/AUwVbYUDu6",
-  "termo": "body splash",
-  "nota": "4.9",
-  "vendas": 2723,
-  "beneficio": "Perfume leve pro dia a dia.",
-  "data": "2026-12-21T00:26:28.839001+00:00"
  }
 ]
