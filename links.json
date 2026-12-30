@@ -1,5 +1,41 @@
 [
  {
+  "num": 172,
+  "nome": "Corretivo Líquido Under Eye 10 ML",
+  "preco": 16.99,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-823oh-mooszr6efbwgfc",
+  "link": "https://s.shopee.com.br/4fyxnfKkWe",
+  "termo": "corretivo",
+  "nota": "4.9",
+  "vendas": 3287,
+  "beneficio": "Cobre bem e fica natural.",
+  "data": "2026-12-30T12:17:38.095198+00:00"
+ },
+ {
+  "num": 171,
+  "nome": "Óleo de Tratamento SOS Cachos 10 em 1",
+  "preco": 18.8,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-825a4-mfubjf1fva4pe1",
+  "link": "https://s.shopee.com.br/AAJuLluvkH",
+  "termo": "óleo capilar",
+  "nota": "4.9",
+  "vendas": 2744,
+  "beneficio": "Pontas macias e sem frizz.",
+  "data": "2026-12-30T12:17:38.095194+00:00"
+ },
+ {
+  "num": 170,
+  "nome": "Sérum Mix-01 Reduz poros e oleosidade",
+  "preco": 34.87,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820m1-mq2ga1jkrocgae",
+  "link": "https://s.shopee.com.br/1qemQSIGh3",
+  "termo": "sérum facial",
+  "nota": "4.8",
+  "vendas": 4778,
+  "beneficio": "Poucas gotinhas já fazem diferença na rotina.",
+  "data": "2026-12-30T12:17:38.095172+00:00"
+ },
+ {
   "num": 169,
   "nome": "LILYCUTE Esmalte Em Gel Magnético",
   "preco": 9.9,
@@ -682,41 +718,5 @@
   "vendas": 3062,
   "beneficio": "Absorve rápido, sem melar.",
   "data": "2026-12-22T12:18:24.608960+00:00"
- },
- {
-  "num": 112,
-  "nome": "4 Body Splash Árabe Importado Luxury",
-  "preco": 59.99,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lm-mlnjovwekr2dd2",
-  "link": "https://s.shopee.com.br/907jN0bILZ",
-  "termo": "body splash",
-  "nota": "4.7",
-  "vendas": 2861,
-  "beneficio": "Perfume leve pro dia a dia.",
-  "data": "2026-12-21T23:48:19.727983+00:00"
- },
- {
-  "num": 111,
-  "nome": "Skin Care Completo Rosa Mosqueta",
-  "preco": 62.9,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-8259c-msee01glajuxe5",
-  "link": "https://s.shopee.com.br/3LTMcasT5R",
-  "termo": "água micelar",
-  "nota": "4.9",
-  "vendas": 358,
-  "beneficio": "Limpeza suave pra pele sensível.",
-  "data": "2026-12-21T23:48:19.727976+00:00"
- },
- {
-  "num": 110,
-  "nome": "Elseve colágeno lifter sh + cond",
-  "preco": 79.99,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-8262w-mke65orrfgg5fe",
-  "link": "https://s.shopee.com.br/8AYcNTVfTK",
-  "termo": "leave-in",
-  "nota": "4.9",
-  "vendas": 2602,
-  "beneficio": "Desembaraça e protege do calor.",
-  "data": "2026-12-21T23:48:19.727955+00:00"
  }
 ]
