@@ -1,5 +1,41 @@
 [
  {
+  "num": 176,
+  "nome": "Pincel de Maquiagem Dupla Ponta",
+  "preco": 19.98,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbcrjzy155zj9b",
+  "link": "https://s.shopee.com.br/W9QQtNmb0",
+  "termo": "base líquida",
+  "nota": "4.8",
+  "vendas": 6156,
+  "beneficio": "Pele uniforme com acabamento natural.",
+  "data": "2026-12-31T12:17:42.734510+00:00"
+ },
+ {
+  "num": 175,
+  "nome": "Body Splash Ameixa Negra 200ml BELKIT",
+  "preco": 23.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lz-mmryvuvziznk30",
+  "link": "https://s.shopee.com.br/9ph5Y2fNuJ",
+  "termo": "body splash",
+  "nota": "4.8",
+  "vendas": 1506,
+  "beneficio": "Perfume leve pro dia a dia.",
+  "data": "2026-12-31T12:17:42.734505+00:00"
+ },
+ {
+  "num": 174,
+  "nome": "Creme de Tratamento Colágeno Lifter",
+  "preco": 65.9,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820l6-msof4dg35pms37",
+  "link": "https://s.shopee.com.br/3LTbo5zNvw",
+  "termo": "óleo capilar",
+  "nota": "4.9",
+  "vendas": 2692,
+  "beneficio": "Brilho no cabelo com poucas gotas.",
+  "data": "2026-12-31T12:17:42.734487+00:00"
+ },
+ {
   "num": 173,
   "nome": "Máscara Para Cílios A Prova D Água 2",
   "preco": 11.99,
@@ -682,41 +718,5 @@
   "vendas": 4365,
   "beneficio": "Cabelo protegido enquanto você dorme.",
   "data": "2026-12-22T15:18:06.322414+00:00"
- },
- {
-  "num": 116,
-  "nome": "Facial Kokeshi Completo 3 Passos",
-  "preco": 66.32,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
-  "link": "https://s.shopee.com.br/AUwYBc3C2q",
-  "termo": "skin care",
-  "nota": "4.9",
-  "vendas": 12883,
-  "beneficio": "Pele cuidada com pouco.",
-  "data": "2026-12-22T15:18:06.322392+00:00"
- },
- {
-  "num": 115,
-  "nome": "Magic X&D Remover Removedor",
-  "preco": 17.5,
-  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln39nbt93ayr7d",
-  "link": "https://s.shopee.com.br/2VuGSYqgtg",
-  "termo": "esmalte",
-  "nota": "4.7",
-  "vendas": 4027,
-  "beneficio": "Cor bonita e boa duração.",
-  "data": "2026-12-22T12:18:24.608985+00:00"
- },
- {
-  "num": 114,
-  "nome": "Sabonete Limpeza Facial Vitamina C",
-  "preco": 26.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820mg-mqdg2cid73sw16",
-  "link": "https://s.shopee.com.br/5qAiQgZX56",
-  "termo": "sabonete facial",
-  "nota": "5",
-  "vendas": 1276,
-  "beneficio": "Pele fresquinha de manhã e à noite.",
-  "data": "2026-12-22T12:18:24.608979+00:00"
  }
 ]
