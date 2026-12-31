@@ -1,5 +1,53 @@
 [
  {
+  "num": 180,
+  "nome": "Creme Hidratante De Uréia 240g",
+  "preco": 10.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7qukw-lk17m2oewl5ybd",
+  "link": "https://s.shopee.com.br/9AROxGDnEd",
+  "termo": "hidratante corporal",
+  "nota": "4.8",
+  "vendas": 1982,
+  "beneficio": "Pele macia e cheirosa o dia inteiro.",
+  "data": "2026-12-31T15:18:51.456257+00:00"
+ },
+ {
+  "num": 179,
+  "nome": "Batom Líquido Matte 24, 30, 48 horas",
+  "preco": 17.95,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820m9-mwuba86337k12b",
+  "link": "https://s.shopee.com.br/9Kkp9Z4MML",
+  "termo": "batom matte",
+  "nota": "4.8",
+  "vendas": 1743,
+  "beneficio": "Cor intensa que dura horas.",
+  "data": "2026-12-31T15:18:51.456253+00:00"
+ },
+ {
+  "num": 178,
+  "nome": "Shampoo , Condicionador e Creme",
+  "preco": 36.0,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-md7u9zvoly5udd",
+  "link": "https://s.shopee.com.br/2gDvDJPCYW",
+  "termo": "creme de pentear",
+  "nota": "4.9",
+  "vendas": 998,
+  "beneficio": "Cabelo alinhado o dia todo.",
+  "data": "2026-12-31T15:18:51.456247+00:00"
+ },
+ {
+  "num": 177,
+  "nome": "Skincare Vitamina C",
+  "preco": 40.98,
+  "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbp86kciva6x15",
+  "link": "https://s.shopee.com.br/115hEFMofE",
+  "termo": "sabonete facial",
+  "nota": "4.9",
+  "vendas": 1095,
+  "beneficio": "Pele fresquinha de manhã e à noite.",
+  "data": "2026-12-31T15:18:51.456228+00:00"
+ },
+ {
   "num": 176,
   "nome": "Pincel de Maquiagem Dupla Ponta",
   "preco": 19.98,
@@ -670,53 +718,5 @@
   "vendas": 2625,
   "beneficio": "Olhar marcado sem esforço.",
   "data": "2026-12-23T12:18:43.530950+00:00"
- },
- {
-  "num": 120,
-  "nome": "Skincare 4 Peças Tiara Nuvem + 2",
-  "preco": 16.99,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-8258q-mtpbtbs04e0yf1",
-  "link": "https://s.shopee.com.br/AKd9NpjEN8",
-  "termo": "faixa skincare",
-  "nota": "4.8",
-  "vendas": 676,
-  "beneficio": "Fofinha e prática.",
-  "data": "2026-12-23T12:18:43.530944+00:00"
- },
- {
-  "num": 119,
-  "nome": "Óleo Capilar Oil Reflections Wella",
-  "preco": 30.8,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lo-mto527yk6mm992",
-  "link": "https://s.shopee.com.br/1Cx4qIAWf",
-  "termo": "óleo capilar",
-  "nota": "4.8",
-  "vendas": 6715,
-  "beneficio": "Brilho no cabelo com poucas gotas.",
-  "data": "2026-12-23T12:18:43.530925+00:00"
- },
- {
-  "num": 118,
-  "nome": "1pc Profissional De Aço Inoxidável",
-  "preco": 10.99,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-81zww-milv72plxkp012",
-  "link": "https://s.shopee.com.br/5Av1poaYhY",
-  "termo": "manicure",
-  "nota": "4.8",
-  "vendas": 6075,
-  "beneficio": "Economia de salão todo mês.",
-  "data": "2026-12-22T15:18:06.322419+00:00"
- },
- {
-  "num": 117,
-  "nome": "Touca de Cetim Ant Frizz Com Faixa",
-  "preco": 12.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-me2grmes8v7m7f",
-  "link": "https://s.shopee.com.br/70Mg1BKqie",
-  "termo": "touca de cetim",
-  "nota": "4.8",
-  "vendas": 4365,
-  "beneficio": "Cabelo protegido enquanto você dorme.",
-  "data": "2026-12-22T15:18:06.322414+00:00"
  }
 ]
