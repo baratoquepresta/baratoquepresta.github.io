@@ -1,5 +1,65 @@
 [
  {
+  "num": 194,
+  "nome": "13 Pçs Pinceis De Maquiagem",
+  "preco": 12.98,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820lu-mopdaok1sweb4f",
+  "link": "https://s.shopee.com.br/4B2lA13kaw",
+  "termo": "pó compacto",
+  "nota": "4.8",
+  "vendas": 2016,
+  "beneficio": "Tira o brilho e segura a make.",
+  "data": "2027-01-01T23:48:38.580201+00:00"
+ },
+ {
+  "num": 193,
+  "nome": "Removedor de esmalte em gel",
+  "preco": 12.99,
+  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfww01aa366f34",
+  "link": "https://s.shopee.com.br/3g6UZ61fLY",
+  "termo": "esmalte",
+  "nota": "4.8",
+  "vendas": 2029,
+  "beneficio": "Unha feita em casa com cara de salão.",
+  "data": "2027-01-01T23:48:38.580196+00:00"
+ },
+ {
+  "num": 192,
+  "nome": "Cola para Extensão de Cílios",
+  "preco": 13.89,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820me-mu4fq7h2p6o06d",
+  "link": "https://s.shopee.com.br/115jOC7Lgz",
+  "termo": "removedor de maquiagem",
+  "nota": "4.9",
+  "vendas": 2280,
+  "beneficio": "Remove até a make à prova d'água.",
+  "data": "2027-01-01T23:48:38.580190+00:00"
+ },
+ {
+  "num": 191,
+  "nome": "Koloss Batom Lipstick 151 - Rosa",
+  "preco": 19.25,
+  "img": "https://cf.shopee.com.br/file/br-11134207-820mb-mqm9yic8ge8280",
+  "link": "https://s.shopee.com.br/5LEiY9iBtZ",
+  "termo": "hidratante corporal",
+  "nota": "4.9",
+  "vendas": 1801,
+  "beneficio": "Absorve rápido, sem melar.",
+  "data": "2027-01-01T23:48:38.580182+00:00"
+ },
+ {
+  "num": 190,
+  "nome": "05 Escova Raquete Flex Mágica e Polvo",
+  "preco": 49.9,
+  "img": "https://cf.shopee.com.br/file/sg-11134201-822xr-mo8c5nfwkh6q4c",
+  "link": "https://s.shopee.com.br/4qIRxEfcq6",
+  "termo": "touca de cetim",
+  "nota": "4.9",
+  "vendas": 2078,
+  "beneficio": "Acorda com menos frizz.",
+  "data": "2027-01-01T23:48:38.580137+00:00"
+ },
+ {
   "num": 189,
   "nome": "Protetor Solar Facial L Oréal Paris",
   "preco": 48.9,
@@ -658,65 +718,5 @@
   "vendas": 2549,
   "beneficio": "Pele macia e cheirosa o dia inteiro.",
   "data": "2026-12-24T23:48:43.851818+00:00"
- },
- {
-  "num": 134,
-  "nome": "Água Micelar c/ 4,5% de Tensoativos",
-  "preco": 44.59,
-  "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mej14rmt9ts17a",
-  "link": "https://s.shopee.com.br/3g6Hnt5Rsa",
-  "termo": "água micelar",
-  "nota": "4.9",
-  "vendas": 300,
-  "beneficio": "Tira a make sem esfregar.",
-  "data": "2026-12-24T23:48:43.851796+00:00"
- },
- {
-  "num": 133,
-  "nome": "Gel para Sobrancelhas Creme e Cera",
-  "preco": 15.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820lr-mmq8nbxvme4nd8",
-  "link": "https://s.shopee.com.br/4B2XpmVm1t",
-  "termo": "pincel de maquiagem",
-  "nota": "4.8",
-  "vendas": 7448,
-  "beneficio": "Macio e espalha tudo direitinho.",
-  "data": "2026-12-24T15:17:39.110188+00:00"
- },
- {
-  "num": 132,
-  "nome": "Shampoo + Condicionador + Creme",
-  "preco": 46.1,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820mg-msr3shcqrz0n32",
-  "link": "https://s.shopee.com.br/4B2XpmMUcz",
-  "termo": "creme de pentear",
-  "nota": "4.9",
-  "vendas": 1343,
-  "beneficio": "Cachos definidos e sem frizz.",
-  "data": "2026-12-24T15:17:39.110182+00:00"
- },
- {
-  "num": 131,
-  "nome": "Body Splash Spoiler Cheiro de Riqueza",
-  "preco": 69.9,
-  "img": "https://cf.shopee.com.br/file/br-11134207-820l6-mts7h1wkj4znbe",
-  "link": "https://s.shopee.com.br/gSffLVlGe",
-  "termo": "body splash",
-  "nota": "4.9",
-  "vendas": 2599,
-  "beneficio": "Cheirinho gostoso que dura.",
-  "data": "2026-12-24T15:17:39.110162+00:00"
- },
- {
-  "num": 130,
-  "nome": "Óleo Capilar Superpoderoso Cresce",
-  "preco": 9.9,
-  "img": "https://cf.shopee.com.br/file/sg-11134201-822zh-mibq0gk00b2b02",
-  "link": "https://s.shopee.com.br/9V43zEQ2ou",
-  "termo": "óleo capilar",
-  "nota": "4.9",
-  "vendas": 3748,
-  "beneficio": "Brilho no cabelo com poucas gotas.",
-  "data": "2026-12-24T12:17:33.079384+00:00"
  }
 ]
